@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Preventive maintenance cycle</title>
+  <desc id="desc">Schedule a visit, inspect equipment, service the units and record findings before the next visit.</desc>
+  <defs>
+    <marker id="flow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#0966a8"/></marker>
+    <marker id="return" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#529429"/></marker>
+  </defs>
+  <rect width="640" height="400" fill="#f5fafc"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M379 59Q479 59 499 134" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M461 279Q437 300 381 300" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M259 300Q206 300 177 279" fill="none" stroke="#529429" stroke-width="5" marker-end="url(#return)"/>
+    <path d="M141 134Q162 59 261 59" fill="none" stroke="#529429" stroke-width="5" marker-end="url(#return)"/>
+    <g transform="translate(320 58) ">
+    <circle cx="0" cy="0" r="44" fill="white" stroke="#bcd8e8" stroke-width="3"/>
+    <rect x="-24" y="-20" width="48" height="44" rx="4" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M-24-8H24M-13-26V-15M13-26V-15" fill="none" stroke="#0a3153" stroke-width="3"/>
+    <path d="M-11 7l7 7 15-15" fill="none" stroke="#529429" stroke-width="4"/>
+    <text x="0" y="74" font-size="21" font-weight="600" fill="#0a3153">Schedule</text>
+    </g>
+    <g transform="translate(504 185) ">
+    <circle cx="0" cy="0" r="44" fill="white" stroke="#bcd8e8" stroke-width="3"/>
+    <circle cx="-5" cy="-5" r="17" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path d="M8 8L24 24" fill="none" stroke="#0a3153" stroke-width="6"/>
+    <path d="M-12-5l5 5 9-10" fill="none" stroke="#529429" stroke-width="3"/>
+    <text x="0" y="74" font-size="21" font-weight="600" fill="#0a3153">Inspect</text>
+    </g>
+    <g transform="translate(320 300) ">
+    <circle cx="0" cy="0" r="44" fill="white" stroke="#bcd8e8" stroke-width="3"/>
+    <path d="M-23 14L2-8Q1-29 18-24L8-14L14-8L25-18Q29 1 9 0L-14 24Q-23 25-23 14Z" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <circle cx="-15" cy="16" r="2" fill="#0a3153" stroke="none" stroke-width="3"/>
+    <text x="0" y="74" font-size="21" font-weight="600" fill="#0a3153">Service</text>
+    </g>
+    <g transform="translate(136 185) ">
+    <circle cx="0" cy="0" r="44" fill="white" stroke="#bcd8e8" stroke-width="3"/>
+    <rect x="-19" y="-24" width="38" height="49" rx="3" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M-10-12H11M-10-3H11" fill="none" stroke="#0a3153" stroke-width="3"/>
+    <path d="M-10 10L-3 16L10 4" fill="none" stroke="#529429" stroke-width="4"/>
+    <text x="0" y="74" font-size="21" font-weight="600" fill="#0a3153">Record findings</text>
+    </g>
+    <text x="320" y="194" font-size="20" font-weight="600" fill="#0966a8">AC maintenance</text>
+  </g>
+</svg>

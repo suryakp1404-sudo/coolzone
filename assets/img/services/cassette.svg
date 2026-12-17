@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Four-way ceiling cassette</title>
+  <desc id="desc">A ceiling cassette draws air into its centre grille and distributes cooled air through the four perimeter outlets.</desc>
+  <defs>
+    <marker id="flow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#0966a8"/></marker>
+    <marker id="return" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#529429"/></marker>
+  </defs>
+  <rect width="640" height="400" fill="#f5fafc"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(320 199) ">
+    <rect x="-97" y="-97" width="194" height="194" rx="12" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <rect x="-65" y="-65" width="130" height="130" rx="8" fill="#ebf5fc" stroke="#0a3153" stroke-width="2"/>
+    <path d="M-51 -48H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -42H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -36H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -30H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -24H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -18H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -12H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 -6H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 0H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 6H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 12H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 18H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 24H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 30H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 36H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 42H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <path d="M-51 48H51" fill="none" stroke="#6297b7" stroke-width="2"/>
+    <g transform="translate(0 0) rotate(0)">
+    <path d="M-74-85H74L60-75H-60Z" fill="#0966a8" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 0) rotate(90)">
+    <path d="M-74-85H74L60-75H-60Z" fill="#0966a8" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 0) rotate(180)">
+    <path d="M-74-85H74L60-75H-60Z" fill="#0966a8" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 0) rotate(270)">
+    <path d="M-74-85H74L60-75H-60Z" fill="#0966a8" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <circle cx="80" cy="80" r="4" fill="#529429" stroke="none" stroke-width="3"/>
+    </g>
+    <g transform="translate(320 199) rotate(0)">
+    <path d="M0-106V-153" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M-35-106Q-42-140 -68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M35-106Q42-140 68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    </g>
+    <g transform="translate(320 199) rotate(90)">
+    <path d="M0-106V-153" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M-35-106Q-42-140 -68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M35-106Q42-140 68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    </g>
+    <g transform="translate(320 199) rotate(180)">
+    <path d="M0-106V-153" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M-35-106Q-42-140 -68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M35-106Q42-140 68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    </g>
+    <g transform="translate(320 199) rotate(270)">
+    <path d="M0-106V-153" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M-35-106Q-42-140 -68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M35-106Q42-140 68-148" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    </g>
+    <text x="116" y="53" font-size="20" font-weight="600" fill="#0a3153">Ceiling view</text>
+    <text x="520" y="49" font-size="20" font-weight="600" fill="#0a3153">Air intake</text>
+    <path d="M519 63V86L392 181H344" fill="none" stroke="#0a3153" stroke-width="2"/>
+    <circle cx="344" cy="181" r="5" fill="#0a3153" stroke="white" stroke-width="2"/>
+    <text x="117" y="360" font-size="20" font-weight="600" fill="#0966a8">Cooled air</text>
+    <path d="M118 327V239L158 199" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <circle cx="158" cy="199" r="5" fill="#0966a8" stroke="white" stroke-width="2"/>
+  </g>
+</svg>

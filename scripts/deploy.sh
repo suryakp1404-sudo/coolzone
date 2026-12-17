@@ -57,15 +57,17 @@ main() {
 
   commit=$(git rev-parse HEAD)
   # An older script can pull this commit before it knows about new files.
-  # Check every published root file before skipping an unchanged commit.
-  # Only these paths under legacy/ are public, each at most one directory deep.
-  set -- sitemap.xml robots.txt brochure.html gallery.html \
-    legacy/vrf-systems/index.html legacy/contact-us/index.html \
+  # Publish service pages before the navigation and sitemap that link to them.
+  # Keep destination paths at most one directory deep for the checks below.
+  set -- vrf-systems/index.html chillers-hyderabad/index.html \
+    cassette-ac-hyderabad/index.html hvac-contractors-hyderabad/index.html \
+    ac-amc-hyderabad/index.html cleanrooms-hyderabad/index.html \
+    legacy/chilled-water-systems/index.html legacy/contact-us/index.html \
     legacy/customer-support/index.html legacy/ventilation-systems/index.html \
     legacy/hvac-design/index.html legacy/company-profile/index.html legacy/czas-profile/index.html \
     legacy/clean-rooms/index.html legacy/whom-we-serve/index.html \
     legacy/quality-policy/index.html legacy/bluestar-process-chillers.html \
-    index.html
+    brochure.html gallery.html index.html sitemap.xml robots.txt
   complete=yes
   for file do
     if [ ! -f "$file" ] || [ -L "$file" ]; then

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Chilled water loop</title>
+  <desc id="desc">A pump circulates chilled water from a chiller to an air handling unit. Warmer water returns to the chiller.</desc>
+  <defs>
+    <marker id="flow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#0966a8"/></marker>
+    <marker id="return" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#529429"/></marker>
+  </defs>
+  <rect width="640" height="400" fill="#f5fafc"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+    <text x="320" y="43" font-size="21" font-weight="600" fill="#0966a8">Chilled water supply</text>
+    <text x="320" y="369" font-size="21" font-weight="600" fill="#397019">Water return</text>
+    <path d="M124 124V83Q124 74 133 74H509Q518 74 518 83V131" fill="none" stroke="#0966a8" stroke-width="5"/>
+    <path d="M365 74H424" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M235 74H278" fill="none" stroke="#0966a8" stroke-width="5" marker-end="url(#flow)"/>
+    <path d="M440 246V310Q440 319 431 319H213Q204 319 204 310V249" fill="none" stroke="#529429" stroke-width="5"/>
+    <path d="M364 319H293" fill="none" stroke="#529429" stroke-width="5" marker-end="url(#return)"/>
+    <g transform="translate(39 124) ">
+    <rect x="9" y="127" width="28" height="12" rx="3" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    <rect x="134" y="127" width="28" height="12" rx="3" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    <rect x="0" y="0" width="171" height="130" rx="6" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M0 79H171M85 0V79" fill="none" stroke="#0a3153" stroke-width="2"/>
+    <g transform="translate(43 40) scale(0.889)">
+    <circle cx="0" cy="0" r="36" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path transform="rotate(0)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(72)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(144)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(216)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(288)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <circle cx="0" cy="0" r="5" fill="white" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <g transform="translate(128 40) scale(0.889)">
+    <circle cx="0" cy="0" r="36" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path transform="rotate(0)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(72)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(144)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(216)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(288)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <circle cx="0" cy="0" r="5" fill="white" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <rect x="12" y="92" width="47" height="24" rx="3" fill="#e0f1fa" stroke="#0a3153" stroke-width="2"/>
+    <path d="M21 104H36" fill="none" stroke="#529429" stroke-width="5"/>
+    <path d="M85 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M92 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M99 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M106 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M113 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M120 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M127 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M134 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M141 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M148 92v24" fill="none" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <g transform="translate(438 132) ">
+    <rect x="0" y="0" width="164" height="118" rx="5" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <rect x="10" y="12" width="49" height="94" rx="1" fill="#e0f1fa" stroke="#0a3153" stroke-width="2"/>
+    <path d="M17 18v82" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M26 18v82" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M35 18v82" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M44 18v82" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M53 18v82" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <g transform="translate(109 59) scale(1.139)">
+    <circle cx="0" cy="0" r="36" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path transform="rotate(0)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(72)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(144)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(216)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(288)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <circle cx="0" cy="0" r="5" fill="white" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <rect x="10" y="118" width="144" height="12" rx="2" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <circle cx="320" cy="74" r="23" fill="white" stroke="#0966a8" stroke-width="3"/>
+    <path d="M310 60V88L336 74Z" fill="#0966a8" stroke="#0966a8" stroke-width="2"/>
+    <text x="320" y="126" font-size="20" font-weight="600" fill="#0a3153">Pump</text>
+    <text x="124" y="291" font-size="20" font-weight="600" fill="#0a3153">Chiller</text>
+    <text x="518" y="291" font-size="20" font-weight="600" fill="#0a3153">Air handler</text>
+  </g>
+</svg>

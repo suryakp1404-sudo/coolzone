@@ -13,23 +13,27 @@ const shell = process.env.DEPLOY_TEST_SHELL || '/bin/sh';
 const gitBinary = process.env.DEPLOY_TEST_GIT || 'git';
 const slash = value => value.replaceAll('\\', '/');
 const env = { ...process.env, GIT_TERMINAL_PROMPT: '0' };
+const servicePages = [
+  'vrf-systems/index.html', 'chillers-hyderabad/index.html', 'cassette-ac-hyderabad/index.html',
+  'hvac-contractors-hyderabad/index.html', 'ac-amc-hyderabad/index.html', 'cleanrooms-hyderabad/index.html',
+];
 const legacyPages = [
-  'vrf-systems/index.html', 'contact-us/index.html', 'customer-support/index.html',
+  'chilled-water-systems/index.html', 'contact-us/index.html', 'customer-support/index.html',
   'ventilation-systems/index.html', 'hvac-design/index.html', 'company-profile/index.html', 'czas-profile/index.html',
   'clean-rooms/index.html', 'whom-we-serve/index.html', 'quality-policy/index.html',
   'bluestar-process-chillers.html',
 ];
 let checks = 0;
 
-function writeLegacyPages(version) {
-  for (const page of legacyPages) {
-    const file = path.join(source, 'legacy', page);
+function writePages(version) {
+  for (const page of [...servicePages, ...legacyPages]) {
+    const file = path.join(source, legacyPages.includes(page) ? 'legacy' : '', page);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, `${page} ${version}`);
   }
 }
-function assertLegacyPages(version) {
-  for (const page of legacyPages) {
+function assertPages(version) {
+  for (const page of [...servicePages, ...legacyPages]) {
     assert.equal(fs.readFileSync(path.join(destination, page), 'utf8'), `${page} ${version}`);
   }
 }
@@ -82,7 +86,8 @@ try {
   fs.writeFileSync(path.join(source, 'brochure.html'), 'brochure one');
   fs.writeFileSync(path.join(source, 'robots.txt'), 'robots one');
   fs.writeFileSync(path.join(source, 'sitemap.xml'), 'sitemap one');
-  writeLegacyPages('one');
+  writePages('one');
+  fs.writeFileSync(path.join(source, 'vrf-systems', 'unlisted.txt'), 'private');
   fs.writeFileSync(path.join(source, 'legacy', 'contact-us', 'unlisted.txt'), 'private');
   fs.writeFileSync(path.join(source, 'assets', 'style.css'), 'version one');
   fs.writeFileSync(path.join(source, '.gitattributes'), '*.sh text eol=lf\n');
@@ -91,6 +96,8 @@ try {
   git(root, 'clone', '-q', source, server);
   const marker = path.join(server, '.git', 'coolzone-last-deployed');
   fs.writeFileSync(path.join(destination, '.htaccess'), 'hosting settings');
+  fs.mkdirSync(path.join(destination, 'vrf-systems'));
+  fs.writeFileSync(path.join(destination, 'vrf-systems', 'index.html'), 'old redirect');
   fs.mkdirSync(path.join(destination, 'contact-us'));
   fs.writeFileSync(path.join(destination, 'contact-us', 'hosting.txt'), 'keep');
 
@@ -101,7 +108,8 @@ try {
     assert.equal(fs.readFileSync(path.join(destination, 'brochure.html'), 'utf8'), 'brochure one');
     assert.equal(fs.readFileSync(path.join(destination, 'robots.txt'), 'utf8'), 'robots one');
     assert.equal(fs.readFileSync(path.join(destination, 'sitemap.xml'), 'utf8'), 'sitemap one');
-    assertLegacyPages('one');
+    assertPages('one');
+    assert.equal(fs.existsSync(path.join(destination, 'vrf-systems', 'unlisted.txt')), false);
     assert.equal(fs.existsSync(path.join(destination, 'legacy')), false);
     assert.equal(fs.existsSync(path.join(destination, 'contact-us', 'unlisted.txt')), false);
     assert.equal(fs.readFileSync(path.join(destination, 'contact-us', 'hosting.txt'), 'utf8'), 'keep');
@@ -118,8 +126,19 @@ try {
   fs.writeFileSync(path.join(source, 'brochure.html'), 'brochure two');
   fs.writeFileSync(path.join(source, 'robots.txt'), 'robots two');
   fs.writeFileSync(path.join(source, 'sitemap.xml'), 'sitemap two');
-  writeLegacyPages('two');
+  writePages('two');
   const second = commit(source, 'Second version');
+  check('a failed service page leaves the previous navigation and sitemap in place', () => {
+    const blocked = path.join(destination, 'chillers-hyderabad', 'index.html');
+    fs.unlinkSync(blocked);
+    fs.mkdirSync(blocked);
+    deploy(1);
+    assert.equal(fs.readFileSync(marker, 'utf8').trim(), first);
+    for (const file of ['index.html', 'brochure.html', 'gallery.html', 'sitemap.xml']) {
+      assert.match(fs.readFileSync(path.join(destination, file), 'utf8'), /one$/);
+    }
+    fs.rmdirSync(blocked);
+  });
   check('new commit is fetched and published', () => {
     deploy(0);
     assert.equal(fs.readFileSync(path.join(destination, 'index.html'), 'utf8'), 'version two');
@@ -127,7 +146,7 @@ try {
     assert.equal(fs.readFileSync(path.join(destination, 'brochure.html'), 'utf8'), 'brochure two');
     assert.equal(fs.readFileSync(path.join(destination, 'robots.txt'), 'utf8'), 'robots two');
     assert.equal(fs.readFileSync(path.join(destination, 'sitemap.xml'), 'utf8'), 'sitemap two');
-    assertLegacyPages('two');
+    assertPages('two');
     assert.equal(fs.readFileSync(marker, 'utf8').trim(), second);
   });
   check('missing gallery is published even when a previous script already recorded the commit', () => {
@@ -150,7 +169,12 @@ try {
   check('missing legacy route is restored without a new commit', () => {
     fs.unlinkSync(path.join(destination, 'clean-rooms', 'index.html'));
     deploy(0);
-    assertLegacyPages('two');
+    assertPages('two');
+  });
+  check('missing service page is restored without a new commit', () => {
+    fs.unlinkSync(path.join(destination, 'vrf-systems', 'index.html'));
+    deploy(0);
+    assertPages('two');
   });
   check('a linked legacy directory cannot redirect publication outside public_html', () => {
     const directory = path.join(destination, 'clean-rooms');

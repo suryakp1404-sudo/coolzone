@@ -64,6 +64,7 @@
     select('#navbar').classList.toggle('navbar-mobile')
     this.classList.toggle('bi-list')
     this.classList.toggle('bi-x')
+    this.setAttribute('aria-expanded', String(this.classList.contains('bi-x')))
   })
 
   /**
@@ -82,6 +83,7 @@
     if (e.defaultPrevented || !navbar.classList.contains('navbar-mobile')) return
     navbar.classList.remove('navbar-mobile')
     select('.mobile-nav-toggle').classList.replace('bi-x', 'bi-list')
+    select('.mobile-nav-toggle').setAttribute('aria-expanded', 'false')
   }, true)
 
   /**

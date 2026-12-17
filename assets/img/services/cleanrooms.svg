@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Cleanroom air path</title>
+  <desc id="desc">Air enters through a ceiling filter, flows through the work area and leaves through low-level return grilles.</desc>
+  <defs>
+    <marker id="flow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#0966a8"/></marker>
+    <marker id="return" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#529429"/></marker>
+  </defs>
+  <rect width="640" height="400" fill="#f5fafc"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="65" y="115" width="510" height="237" rx="2" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M39 355H601" fill="none" stroke="#bcd8e8" stroke-width="6"/>
+    <rect x="217" y="261" width="206" height="13" rx="2" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path d="M228 275V349M412 275V349M229 328H412" fill="none" stroke="#0a3153" stroke-width="3"/>
+    <rect x="263" y="211" width="114" height="49" rx="4" fill="#ebf5fc" stroke="#0a3153" stroke-width="3"/>
+    <circle cx="284" cy="229" r="6" fill="#529429" stroke="none" stroke-width="3"/>
+    <rect x="300" y="224" width="56" height="11" rx="2" fill="#bcd8e8" stroke="none" stroke-width="3"/>
+    <path d="M278 246H360" fill="none" stroke="#0a3153" stroke-width="2"/>
+    <g transform="translate(203 69) ">
+    <rect x="0" y="0" width="234" height="51" rx="2" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M6 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M21 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M36 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M51 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M66 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M81 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M96 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M111 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M126 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M141 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M156 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M171 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M186 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M201 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M216 8l7.5 34 7.5-34" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M0 51H234" fill="none" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <g transform="translate(65 290) ">
+    <rect x="-7" y="0" width="14" height="54" rx="1" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    <path d="M-6 7h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 17h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 27h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 37h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 47h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <g transform="translate(575 290) ">
+    <rect x="-7" y="0" width="14" height="54" rx="1" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    <path d="M-6 7h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 17h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 27h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 37h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M-6 47h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <text x="320" y="40" font-size="20" font-weight="600" fill="#0a3153">Ceiling filter</text>
+    <text x="320" y="142" font-size="19" font-weight="600" fill="#0966a8">Filtered supply air</text>
+    <path d="M220 156v40" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M270 156v40" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M320 156v40" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M370 156v40" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M420 156v40" fill="none" stroke="#0966a8" stroke-width="4" marker-end="url(#flow)"/>
+    <path d="M203 144Q133 184 133 278Q133 314 79 314" fill="none" stroke="#529429" stroke-width="4" marker-end="url(#return)"/>
+    <path d="M437 144Q507 184 507 278Q507 314 561 314" fill="none" stroke="#529429" stroke-width="4" marker-end="url(#return)"/>
+    <text x="320" y="384" font-size="19" font-weight="600" fill="#397019">Low-level air return</text>
+  </g>
+</svg>

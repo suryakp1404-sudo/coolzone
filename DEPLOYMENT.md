@@ -31,13 +31,18 @@ password prompt; an existing private-repository SSH key must work unattended.
 ## Verification and troubleshooting
 
 - After adding the cron job, allow about a minute and refresh the website.
-  The script publishes the three main HTML pages, `assets/`, `robots.txt` and
-  `sitemap.xml`. It also publishes only the listed pages from `legacy/`
-  at their original URLs. For example, `legacy/contact-us/index.html` becomes
-  `public_html/contact-us/index.html`. Keep those directories free of symlinks.
-  When the script itself changes, a second cron run may be needed to publish
-  new files. Check [robots.txt](https://coolzone.in/robots.txt)
-  and [sitemap.xml](https://coolzone.in/sitemap.xml) after that run.
+  The script copies `assets/`, then the six service pages and the listed
+  `legacy/` pages before updating the main HTML pages, sitemap and robots file.
+  Service pages such as `vrf-systems/index.html` retain their paths under
+  `public_html/`. For legacy pages, the script removes the `legacy/` prefix,
+  so `legacy/chilled-water-systems/index.html` becomes
+  `public_html/chilled-water-systems/index.html`. Keep route directories free
+  of symlinks. Cron restores missing pages even if the commit has not changed.
+- On the first update that moves the VRF page, the old script may report
+  `Expected a regular source file: legacy/vrf-systems/index.html` after
+  fetching the new commit. It stops before copying anything. The next cron
+  run uses the updated script. Check [VRF systems](https://coolzone.in/vrf-systems/)
+  and the [sitemap](https://coolzone.in/sitemap.xml) after that run.
 - In File Manager, enable **Show Hidden Files** and open
   `/home/bbbgv5z3ysnm/repositories/coolzone/.git/coolzone-last-deployed`.
   Its commit ID is written only after the website files have been copied.

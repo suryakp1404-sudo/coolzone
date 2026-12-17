@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Variable refrigerant flow system</title>
+  <desc id="desc">Refrigerant lines connect an outdoor unit to three indoor units.</desc>
+  <defs>
+    <marker id="flow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#0966a8"/></marker>
+    <marker id="return" orient="auto" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9"><path d="M0 0 18 9 0 18 4 9Z" fill="#529429"/></marker>
+  </defs>
+  <rect width="640" height="400" fill="#f5fafc"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(56 97) ">
+    <path d="M-12 211H147" fill="none" stroke="#bcd8e8" stroke-width="3"/>
+    <rect x="10" y="194" width="23" height="16" rx="1" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    <rect x="101" y="194" width="23" height="16" rx="1" fill="#bcd8e8" stroke="#0a3153" stroke-width="3"/>
+    <rect x="0" y="0" width="134" height="198" rx="6" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <rect x="108" y="0" width="26" height="198" rx="5" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path d="M0 99H108M108 1V197" fill="none" stroke="#0a3153" stroke-width="2"/>
+    <g transform="translate(54 51) scale(1.111)">
+    <circle cx="0" cy="0" r="36" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path transform="rotate(0)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(72)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(144)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(216)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(288)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <circle cx="0" cy="0" r="5" fill="white" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <g transform="translate(54 148) scale(1.111)">
+    <circle cx="0" cy="0" r="36" fill="#e0f1fa" stroke="#0a3153" stroke-width="3"/>
+    <path transform="rotate(0)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(72)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(144)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(216)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <path transform="rotate(288)" d="M0-5C-5-23 7-33 20-20Q28-8 15-9Q8-10 3-2" fill="#0966a8"/>
+    <circle cx="0" cy="0" r="5" fill="white" stroke="#0a3153" stroke-width="3"/>
+    </g>
+    <rect x="114" y="15" width="14" height="5" rx="2" fill="#529429" stroke="none" stroke-width="3"/>
+    <path d="M115 151h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M115 158h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M115 165h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M115 172h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <path d="M115 179h12" fill="none" stroke="#0966a8" stroke-width="2"/>
+    </g>
+    <text x="124" y="343" font-size="20" font-weight="600" fill="#0a3153">Outdoor unit</text>
+    <text x="500" y="39" font-size="20" font-weight="600" fill="#0a3153">Indoor units</text>
+    <text x="300" y="43" font-size="19" font-weight="600" fill="#0966a8">Refrigerant</text>
+    <text x="300" y="66" font-size="19" font-weight="600" fill="#0966a8">pipes</text>
+    <path d="M190 196H300M300 302V96Q300 90 306 90H420M300 302Q300 308 306 308H420M300 196H420" fill="none" stroke="#0966a8" stroke-width="6"/>
+    <circle cx="300" cy="196" r="6" fill="white" stroke="#0966a8" stroke-width="4"/>
+    <g transform="translate(420 60) ">
+    <rect x="0" y="0" width="158" height="60" rx="7" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M0 36H158L152 60H6Z" fill="#e0f1fa" stroke="#0a3153" stroke-width="2"/>
+    <path d="M13 48H145M13 54H145" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <rect x="118" y="17" width="24" height="5" rx="2" fill="#529429" stroke="none" stroke-width="3"/>
+    <path d="M34 68l-5 9M80 68v9M126 68l5 9" fill="none" stroke="#0966a8" stroke-width="3"/>
+    </g>
+    <g transform="translate(420 166) ">
+    <rect x="0" y="0" width="158" height="60" rx="7" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M0 36H158L152 60H6Z" fill="#e0f1fa" stroke="#0a3153" stroke-width="2"/>
+    <path d="M13 48H145M13 54H145" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <rect x="118" y="17" width="24" height="5" rx="2" fill="#529429" stroke="none" stroke-width="3"/>
+    <path d="M34 68l-5 9M80 68v9M126 68l5 9" fill="none" stroke="#0966a8" stroke-width="3"/>
+    </g>
+    <g transform="translate(420 278) ">
+    <rect x="0" y="0" width="158" height="60" rx="7" fill="white" stroke="#0a3153" stroke-width="3"/>
+    <path d="M0 36H158L152 60H6Z" fill="#e0f1fa" stroke="#0a3153" stroke-width="2"/>
+    <path d="M13 48H145M13 54H145" fill="none" stroke="#0966a8" stroke-width="2"/>
+    <rect x="118" y="17" width="24" height="5" rx="2" fill="#529429" stroke="none" stroke-width="3"/>
+    <path d="M34 68l-5 9M80 68v9M126 68l5 9" fill="none" stroke="#0966a8" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
