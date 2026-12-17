@@ -31,6 +31,13 @@ password prompt; an existing private-repository SSH key must work unattended.
 ## Verification and troubleshooting
 
 - After adding the cron job, allow about a minute and refresh the website.
+  The script publishes the three main HTML pages, `assets/`, `robots.txt` and
+  `sitemap.xml`. It also publishes only the listed pages from `legacy/`
+  at their original URLs. For example, `legacy/contact-us/index.html` becomes
+  `public_html/contact-us/index.html`. Keep those directories free of symlinks.
+  When the script itself changes, a second cron run may be needed to publish
+  new files. Check [robots.txt](https://coolzone.in/robots.txt)
+  and [sitemap.xml](https://coolzone.in/sitemap.xml) after that run.
 - In File Manager, enable **Show Hidden Files** and open
   `/home/bbbgv5z3ysnm/repositories/coolzone/.git/coolzone-last-deployed`.
   Its commit ID is written only after the website files have been copied.

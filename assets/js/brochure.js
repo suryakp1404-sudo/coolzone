@@ -177,6 +177,9 @@
       }
       if (token !== generation) return;
       currentPage = page;
+      if (pageFragment.test(location.hash)) {
+        history.replaceState(history.state, '', '#page-' + page);
+      }
     } catch (_) {
       if (token === generation) {
         error.textContent = 'This page could not load. Please try again, or use the PDF download below.';
@@ -253,15 +256,37 @@
   zoomDialog.querySelector('button').addEventListener('click', () => zoomDialog.close());
   zoomDialog.addEventListener('close', () => zoomButton.focus({ preventScroll: true }));
 
-  singleQuery.addEventListener('change', () => {
+  function resetReader() {
     generation++;
     if (animation) animation.cancel();
     animation = null;
     busy = false;
+    error.hidden = true;
     render();
+  }
+
+  const pageFragment = /^#page-(\d{1,2})$/;
+  function openChapter() {
+    const match = pageFragment.exec(location.hash);
+    if (!match) return false;
+    currentPage = model.clamp(Number(match[1]));
+    resetReader();
+    reader.querySelector('.reader-shell').scrollIntoView({ block: 'center', behavior: 'instant' });
+    book.focus({ preventScroll: true });
+    return true;
+  }
+
+  singleQuery.addEventListener('change', resetReader);
+  window.addEventListener('hashchange', openChapter);
+  // Selecting the same chapter again does not fire hashchange.
+  document.querySelectorAll('a[href*="#page-"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey &&
+          link.href === location.href && openChapter()) event.preventDefault();
+    });
   });
   reader.querySelector('.reader-controls').hidden = false;
   reader.querySelector('.reader-tools').hidden = false;
   updateSound();
-  render();
+  if (!openChapter()) render();
 })();

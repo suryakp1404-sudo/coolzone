@@ -56,23 +56,47 @@ main() {
   fi
 
   commit=$(git rev-parse HEAD)
-  if [ "$mode" = --pull ] && [ -f "$marker" ] && [ "$(cat "$marker")" = "$commit" ] && [ -f "$destination/index.html" ] && [ -f "$destination/gallery.html" ] && [ -f "$destination/brochure.html" ]; then
+  # An older script can pull this commit before it knows about new files.
+  # Check every published root file before skipping an unchanged commit.
+  # Only these paths under legacy/ are public, each at most one directory deep.
+  set -- sitemap.xml robots.txt brochure.html gallery.html \
+    legacy/vrf-systems/index.html legacy/contact-us/index.html \
+    legacy/customer-support/index.html legacy/ventilation-systems/index.html \
+    legacy/hvac-design/index.html legacy/company-profile/index.html legacy/czas-profile/index.html \
+    legacy/clean-rooms/index.html legacy/whom-we-serve/index.html \
+    legacy/quality-policy/index.html legacy/bluestar-process-chillers.html \
+    index.html
+  complete=yes
+  for file do
+    if [ ! -f "$file" ] || [ -L "$file" ]; then
+      echo "Expected a regular source file: $file" >&2
+      exit 1
+    fi
+    target="$destination/${file#legacy/}"
+    directory=${target%/*}
+    if [ -L "$directory" ] || { [ -e "$directory" ] && [ ! -d "$directory" ]; }; then
+      echo "Unsafe deployment directory: $directory" >&2
+      exit 1
+    fi
+    [ -f "$target" ] || complete=no
+  done
+  test -d assets
+  if [ "$mode" = --pull ] && [ "$complete" = yes ] && [ -f "$marker" ] && [ "$(cat "$marker")" = "$commit" ]; then
     exit 0
   fi
-  test -f index.html
-  test -f gallery.html
-  test -f brochure.html
-  test -d assets
 
   # Publish assets first and replace the entry page only after they are copied.
   # Other hosting files (including .htaccess) are left in place.
   cp -R assets "$destination/"
-  for page in brochure.html gallery.html index.html; do
-    temporary_page=$(mktemp "$destination/.coolzone-page.XXXXXX")
+  for file do
+    target="$destination/${file#legacy/}"
+    directory=${target%/*}
+    [ -d "$directory" ] || mkdir "$directory"
+    temporary_page=$(mktemp "$directory/.coolzone-page.XXXXXX")
     trap 'rm -f -- "$temporary_page"' EXIT HUP INT TERM
-    cp "$page" "$temporary_page"
+    cp "$file" "$temporary_page"
     chmod 644 "$temporary_page"
-    mv -fT "$temporary_page" "$destination/$page"
+    mv -fT "$temporary_page" "$target"
     trap - EXIT HUP INT TERM
   done
 
